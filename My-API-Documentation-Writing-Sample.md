@@ -5,7 +5,7 @@ This is the technical writing portfolio of Kartik Nayak.
 -> What is a Stripe; What's this API all about; Use this API for finance management services for the storage.
 ## How to connect to the Stripe API;  
 ... To connect to the Stripe API, you need to use the https://stripe.com base URL.
-You also need to register your account on Stripe.com to to get access the full URL page.
+You also need to register your account on Stripe.com to get access to the full URL page.
 
 ## How to Authenticate to the Stripe API; Follow the below steps for validation:
 -> Go to the Stripe URL page and click on the Authentication tab.
