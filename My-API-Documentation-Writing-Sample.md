@@ -21,6 +21,6 @@ authenticate via bearer auth (e.g., for a cross-origin request), use -H "Authori
 What can one do using the Stripe API;
 -> As a developer you can:
 * Check the balance on your credit card
-* 
+
 
 
